@@ -119,3 +119,14 @@ if [ "$NEW_STATUS" = "1" ]; then
 else
   echo "藍牙 OFF"
 fi`
+
+## 🛠️ 常見問題與最佳實踐 (Troubleshooting)
+
+### 左 Shift 單鍵切換語言 (防連點與雙擊設定)
+當在 BTT 中使用「單一修飾鍵」 (如左 Shift) 作為切換中英文的快捷鍵時，經常會遇到「連點」、「偶爾失效」或「自動雙擊」的問題。這是因為單修飾鍵如果在還沒放開時就觸發，極容易被系統判定為多次觸發或與系統原生快捷鍵疊加衝突。
+
+**✅ 完美的防彈跳濾波設定 (Anti-bounce) 調整方法：**
+1. **棄用雙快捷鍵組合**：建議將 Action 直接改為系統原生的 **`Change Input Source`** (切換輸入法)，避免 BTT 模擬送出 `Ctrl + Space` 時，與手指實際壓著的 Shift 鍵結合成 `Ctrl + Shift + Space` 導致失效。
+2. 進入該左 Shift 觸發點的 **「進階設定 (Advanced Configuration - 齒輪圖示)」**：
+   - **放開才開槍 (Key Up)**：在動作表格中，確認有一行是 **`Modifier Up`** (放開按鍵)，並且將其右側的 **`Required` (必須)** 打勾。
+   - **防連點冷卻時間**：將左下方滑桿 **`Trigger only if no further keyboard input is recognized for:`** (只有在確認沒有後續按鍵時才觸發) 往右拖曳，設定為 **`0.1` 到 `0.15` seconds**。這能完美過濾手抖或實體鍵盤回彈時的雙重微小電訊號。
