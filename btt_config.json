@@ -1,0 +1,296 @@
+{
+  "triggers": [
+    {
+      "trigger": "⌘⇧⌥⌃-1",
+      "description": "未命名觸發點",
+      "actions": [
+        {
+          "type": "Action",
+          "content": ""
+        }
+      ]
+    },
+    {
+      "trigger": "⌘⇧⌥⌃-1",
+      "description": "未命名觸發點",
+      "actions": [
+        {
+          "type": "Action",
+          "content": ""
+        }
+      ]
+    },
+    {
+      "trigger": "⌘⇧⌥⌃-1",
+      "description": "未命名觸發點",
+      "actions": [
+        {
+          "type": "Action",
+          "content": ""
+        }
+      ]
+    },
+    {
+      "trigger": "⌘⇧⌥⌃-1",
+      "description": "未命名觸發點",
+      "actions": [
+        {
+          "type": "Action",
+          "content": ""
+        }
+      ]
+    },
+    {
+      "trigger": "Up",
+      "description": "8912960",
+      "actions": [
+        {
+          "type": "Action",
+          "content": "/Applications/Logseq.app"
+        },
+        {
+          "type": "Action",
+          "content": ""
+        }
+      ]
+    },
+    {
+      "trigger": "Down",
+      "description": "8912960",
+      "actions": [
+        {
+          "type": "Show/Hide App",
+          "content": "/Applications/Logseq.app"
+        }
+      ]
+    },
+    {
+      "trigger": "⌘⇧⌥⌃-1",
+      "description": "未命名觸發點",
+      "actions": [
+        {
+          "type": "Action",
+          "content": ""
+        }
+      ]
+    },
+    {
+      "trigger": "⌘⇧⌥⌃-1",
+      "description": "未命名觸發點",
+      "actions": [
+        {
+          "type": "Action",
+          "content": ""
+        }
+      ]
+    },
+    {
+      "trigger": "⌘⇧⌥⌃-1",
+      "description": "未命名觸發點",
+      "actions": [
+        {
+          "type": "Action",
+          "content": ""
+        }
+      ]
+    },
+    {
+      "trigger": "⌘⇧⌥⌃-1",
+      "description": "未命名觸發點",
+      "actions": []
+    },
+    {
+      "trigger": "⌘⇧⌥⌃-1",
+      "description": "未命名觸發點",
+      "actions": [
+        {
+          "type": "Action",
+          "content": ""
+        }
+      ]
+    },
+    {
+      "trigger": "Up",
+      "description": "8650753",
+      "actions": [
+        {
+          "type": "Action",
+          "content": ""
+        }
+      ]
+    },
+    {
+      "trigger": "Down",
+      "description": "8650753",
+      "actions": [
+        {
+          "type": "Action",
+          "content": ""
+        }
+      ]
+    },
+    {
+      "trigger": "⌘⇧⌥⌃-1",
+      "description": "未命名觸發點",
+      "actions": [
+        {
+          "type": "Action",
+          "content": ""
+        }
+      ]
+    },
+    {
+      "trigger": "42",
+      "description": "0",
+      "actions": [
+        {
+          "type": "Action",
+          "content": ""
+        }
+      ]
+    },
+    {
+      "trigger": "⌘⇧⌥⌃-1",
+      "description": "未命名觸發點",
+      "actions": [
+        {
+          "type": "Action",
+          "content": ""
+        }
+      ]
+    },
+    {
+      "trigger": "1006",
+      "description": "0",
+      "actions": [
+        {
+          "type": "Action",
+          "content": ""
+        }
+      ]
+    },
+    {
+      "trigger": "⌘⇧⌥⌃-1",
+      "description": "未命名觸發點",
+      "actions": [
+        {
+          "type": "Action",
+          "content": ""
+        }
+      ]
+    },
+    {
+      "trigger": "Up",
+      "description": "8519684",
+      "actions": [
+        {
+          "type": "Action",
+          "content": ""
+        }
+      ]
+    },
+    {
+      "trigger": "Down",
+      "description": "8519684",
+      "actions": [
+        {
+          "type": "Action",
+          "content": ""
+        }
+      ]
+    },
+    {
+      "trigger": "Hyper/Media",
+      "description": "ON Bluetooth",
+      "actions": [
+        {
+          "type": "Action",
+          "content": ""
+        }
+      ]
+    },
+    {
+      "trigger": "Hyper/Media",
+      "description": "OFF Bluetooth",
+      "actions": [
+        {
+          "type": "Action",
+          "content": ""
+        }
+      ]
+    },
+    {
+      "trigger": "Hyper/Media",
+      "description": "ON/OFF Bluetooth",
+      "actions": [
+        {
+          "type": "Action",
+          "content": ""
+        }
+      ]
+    },
+    {
+      "trigger": "Hyper/Media",
+      "description": "262145",
+      "actions": [
+        {
+          "type": "Async Script",
+          "content": "#!/bin/bash\n\nstatus=$(blueutil --power)\n\nif [ \"$status\" = \"1\" ]; then\n    # 藍牙目前 ON → 關閉\n    blueutil --power 0\n    echo \"Bluetooth OFF\"\nelse\n    # 藍牙目前 OFF → 開啟\n    blueutil --power 1\n    echo \"Bluetooth ON\"\nfi\n"
+        },
+        {
+          "type": "HUD Overlay",
+          "content": "{\"BTTActionHUDBlur\":true,\"BTTActionHUDBackground\":\"0.000000, 0.000000, 0.000000, 0.000000\",\"BTTIconConfigImageHeight\":100,\"BTTActionHUDPosition\":0,\"BTTActionHUDDetail\":\"\",\"BTTActionHUDDuration\":0.89999997615814209,\"BTTActionHUDDisplayToUse\":0,\"BTTIconConfigImageWidth\":100,\"BTTActionHUDSlideDirection\":0,\"BTTActionHUDHideWhenOtherHUDAppears\":false,\"BTTActionHUDWidth\":220,\"BTTActionHUDAttributedTitle\":\"{\\\\rtf1\\\\ansi\\\\ansicpg1252\\\\cocoartf2709\\n\\\\cocoatextscaling0\\\\cocoaplatform0{\\\\fonttbl\\\\f0\\\\fswiss\\\\fcharset0 Helvetica-Bold;}\\n{\\\\colortbl;\\\\red255\\\\green255\\\\blue255;\\\\red0\\\\green0\\\\blue0;}\\n{\\\\*\\\\expandedcolortbl;;\\\\cssrgb\\\\c0\\\\c0\\\\c0\\\\c84706\\\\cname labelColor;}\\n\\\\pard\\\\tx560\\\\tx1120\\\\tx1680\\\\tx2240\\\\tx2800\\\\tx3360\\\\tx3920\\\\tx4480\\\\tx5040\\\\tx5600\\\\tx6160\\\\tx6720\\\\pardirnatural\\\\qc\\\\partightenfactor0\\n\\n\\\\f0\\\\b\\\\fs80 \\\\cf2 \\\\{bt_status\\\\}\\\\\\n}\",\"BTTActionHUDBorderWidth\":0,\"BTTActionHUDTitle\":\"\",\"BTTActionHUDHeight\":220}"
+        }
+      ]
+    },
+    {
+      "trigger": "Hyper/Media",
+      "description": "262145",
+      "actions": [
+        {
+          "type": "Async Script",
+          "content": "#!/bin/bash\nstatus=$(blueutil --power)\nif [ \"$status\" = \"1\" ]; then\n    blueutil --power 0\n    echo \"Bluetooth OFF\"\nelse\n    blueutil --power 1\n    echo \"Bluetooth ON\"\nfi\n"
+        },
+        {
+          "type": "HUD Overlay",
+          "content": "{\"BTTActionHUDBlur\":true,\"BTTActionHUDBackground\":\"0.000000, 0.000000, 0.000000, 0.000000\",\"BTTIconConfigImage\":null,\"BTTIconConfigImageHeight\":100,\"BTTActionHUDPosition\":0,\"BTTActionHUDDetail\":\"\",\"BTTActionHUDDuration\":0.89999997615814209,\"BTTActionHUDDisplayToUse\":0,\"BTTIconConfigImageWidth\":100,\"BTTIconConfigSFSymbolName\":\"\",\"BTTActionHUDSlideDirection\":0,\"BTTActionHUDHideWhenOtherHUDAppears\":false,\"BTTActionHUDWidth\":220,\"BTTActionHUDAttributedTitle\":\"{\\\\rtf1\\\\ansi\\\\ansicpg1252\\\\cocoartf2709\\n\\\\cocoatextscaling0\\\\cocoaplatform0{\\\\fonttbl\\\\f0\\\\fswiss\\\\fcharset0 Helvetica-Bold;}\\n{\\\\colortbl;\\\\red255\\\\green255\\\\blue255;\\\\red0\\\\green0\\\\blue0;}\\n{\\\\*\\\\expandedcolortbl;;\\\\cssrgb\\\\c0\\\\c0\\\\c0\\\\c84706\\\\cname labelColor;}\\n\\\\pard\\\\tx560\\\\tx1120\\\\tx1680\\\\tx2240\\\\tx2800\\\\tx3360\\\\tx3920\\\\tx4480\\\\tx5040\\\\tx5600\\\\tx6160\\\\tx6720\\\\pardirnatural\\\\qc\\\\partightenfactor0\\n\\n\\\\f0\\\\b\\\\fs80 \\\\cf2 \\\\{bt_status\\\\}}\",\"BTTActionHUDBorderWidth\":0,\"BTTActionHUDTitle\":\"\",\"BTTIconConfigIconType\":1,\"BTTActionHUDHeight\":220}"
+        }
+      ]
+    },
+    {
+      "trigger": "F8",
+      "description": "Keyboard Shortcut",
+      "actions": []
+    },
+    {
+      "trigger": "F8",
+      "description": "Keyboard Shortcut",
+      "actions": []
+    },
+    {
+      "trigger": "F8",
+      "description": "Keyboard Shortcut",
+      "actions": []
+    },
+    {
+      "trigger": "F8",
+      "description": "Keyboard Shortcut",
+      "actions": []
+    },
+    {
+      "trigger": "F8",
+      "description": "Keyboard Shortcut",
+      "actions": []
+    },
+    {
+      "trigger": "Hyper/Media",
+      "description": "262145",
+      "actions": [
+        {
+          "type": "Async Script",
+          "content": "# 取得 blueutil 的路徑\nif [ -f \"/opt/homebrew/bin/blueutil\" ]; then\n  BLUEUTIL_PATH=\"/opt/homebrew/bin/blueutil\"\nelif [ -f \"/usr/local/bin/blueutil\" ]; then\n  BLUEUTIL_PATH=\"/usr/local/bin/blueutil\"\nelse\n  echo \"錯誤：找不到 blueutil\"\n  exit 1\nfi\n\n# 切換藍牙狀態\n$BLUEUTIL_PATH -p toggle\nsleep 0.5\n\n# 獲取新狀態\nNEW_STATUS=$($BLUEUTIL_PATH -p)\n\n# 根據新狀態，\"echo\" 出結果文字\nif [ \"$NEW_STATUS\" = \"1\" ]; then\n  echo \"藍牙 ON\"\nelse\n  echo \"藍牙 OFF\"\nfi"
+        }
+      ]
+    }
+  ]
+}
