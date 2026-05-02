@@ -1,0 +1,312 @@
+[
+  {
+    "BTTLastUpdatedAt" : 1777737239.8907499,
+    "BTTTriggerType" : 624,
+    "BTTTriggerTypeDescriptionReadOnly" : "Please Select a Trigger ",
+    "BTTTriggerClass" : "BTTTriggerTypeKeySequence",
+    "BTTUUID" : "79D0ED48-B3BE-453C-A517-9D59E4EBC04C",
+    "BTTOrder" : 0,
+    "BTTActionsToExecute" : [
+      {
+        "BTTLastUpdatedAt" : 1774739841.7134309,
+        "BTTTriggerParentUUID" : "79D0ED48-B3BE-453C-A517-9D59E4EBC04C",
+        "BTTIsPureAction" : true,
+        "BTTUUID" : "3337551B-FB04-4E17-902C-521B785A9C12",
+        "BTTLayoutIndependentActionChar" : "SPACE",
+        "BTTShortcutToSend" : "59,49",
+        "BTTOrder" : 1
+      }
+    ],
+    "BTTKeySequence" : {
+      "BTTPauseAfter" : 0.14984130859375,
+      "BTTPauseBetween" : 0.29999999999999999,
+      "BTTKeyCount" : 2,
+      "BTTKeySequenceDownKeys" : [
+        {
+          "BTTKEYCharacter" : "⇧",
+          "BTTKEYCode" : 56,
+          "BTTKEYDown" : 1,
+          "BTTKEYOrderRelevant" : 1,
+          "BTTKEYRequired" : 1
+        }
+      ],
+      "BTTKeySequenceMixedKeys" : [
+        {
+          "BTTKEYCharacter" : "⇧",
+          "BTTKEYCode" : 56,
+          "BTTKEYDown" : 1,
+          "BTTKEYOrderRelevant" : 1,
+          "BTTKEYRequired" : 1
+        },
+        {
+          "BTTKEYCharacter" : "⇧",
+          "BTTKEYCode" : 56,
+          "BTTKEYRequired" : 1
+        }
+      ],
+      "BTTKeySequenceUpKeys" : [
+        {
+          "BTTKEYCharacter" : "⇧",
+          "BTTKEYCode" : 56,
+          "BTTKEYRequired" : 1
+        }
+      ]
+    }
+  },
+  {
+    "BTTLastUpdatedAt" : 1774740633.8723631,
+    "BTTTriggerType" : 624,
+    "BTTTriggerTypeDescriptionReadOnly" : "Please Select a Trigger ",
+    "BTTTriggerClass" : "BTTTriggerTypeKeySequence",
+    "BTTUUID" : "5003B5DC-97A1-4A2A-BF14-D3A8FDC5D90E",
+    "BTTOrder" : 1,
+    "BTTActionsToExecute" : [
+      {
+        "BTTLastUpdatedAt" : 1754498694.230473,
+        "BTTTriggerParentUUID" : "5003B5DC-97A1-4A2A-BF14-D3A8FDC5D90E",
+        "BTTIsPureAction" : true,
+        "BTTUUID" : "0819CB3A-1BF4-428D-BE12-70DCBF5CC1D3",
+        "BTTShortcutToSend" : "59,49",
+        "BTTOrder" : 1
+      }
+    ],
+    "BTTKeySequence" : {
+      "BTTPauseAfter" : 0.14818035188268441,
+      "BTTPauseBetween" : 0.29999999999999999,
+      "BTTKeyCount" : 2,
+      "BTTKeySequenceDownKeys" : [
+        {
+          "BTTKEYCharacter" : "⌘",
+          "BTTKEYCode" : 55,
+          "BTTKEYDown" : 1,
+          "BTTKEYOrderRelevant" : 1,
+          "BTTKEYRequired" : 1
+        }
+      ],
+      "BTTKeySequenceMixedKeys" : [
+        {
+          "BTTKEYCharacter" : "⌘",
+          "BTTKEYCode" : 55,
+          "BTTKEYDown" : 1,
+          "BTTKEYOrderRelevant" : 1,
+          "BTTKEYRequired" : 1
+        },
+        {
+          "BTTKEYCharacter" : "⌘",
+          "BTTKEYCode" : 55,
+          "BTTKEYRequired" : 1
+        }
+      ],
+      "BTTKeySequenceUpKeys" : [
+        {
+          "BTTKEYCharacter" : "⌘",
+          "BTTKEYCode" : 55,
+          "BTTKEYRequired" : 1
+        }
+      ]
+    }
+  },
+  {
+    "BTTLastUpdatedAt" : 1774739889.832135,
+    "BTTTriggerType" : 624,
+    "BTTTriggerTypeDescriptionReadOnly" : "Please Select a Trigger ",
+    "BTTTriggerClass" : "BTTTriggerTypeKeySequence",
+    "BTTUUID" : "1ECF1EDC-10E0-4CAA-970E-E449379C2268",
+    "BTTOrder" : 2,
+    "BTTActionsToExecute" : [
+      {
+        "BTTLastUpdatedAt" : 1754620757.8956451,
+        "BTTTriggerParentUUID" : "1ECF1EDC-10E0-4CAA-970E-E449379C2268",
+        "BTTIsPureAction" : true,
+        "BTTUUID" : "FE817364-0305-4BF1-8D1B-EFD33CE1A31E",
+        "BTTShortcutToSend" : "55,0",
+        "BTTOrder" : 1
+      }
+    ],
+    "BTTKeySequence" : {
+      "BTTPauseBetween" : 0.29999999999999999,
+      "BTTKeyCount" : 2,
+      "BTTKeySequenceDownKeys" : [
+        {
+          "BTTKEYCode" : 54,
+          "BTTKEYDown" : 1,
+          "BTTKEYOrderRelevant" : 1,
+          "BTTKEYRequired" : 1,
+          "BTTKEYTime" : 777347328
+        }
+      ],
+      "BTTKeySequenceMixedKeys" : [
+        {
+          "BTTKEYCode" : 54,
+          "BTTKEYDown" : 1,
+          "BTTKEYOrderRelevant" : 1,
+          "BTTKEYRequired" : 1,
+          "BTTKEYTime" : 777347328
+        },
+        {
+          "BTTKEYCode" : 54,
+          "BTTKEYRequired" : 1,
+          "BTTKEYTime" : 777347328
+        }
+      ],
+      "BTTKeySequenceUpKeys" : [
+        {
+          "BTTKEYCode" : 54,
+          "BTTKEYRequired" : 1,
+          "BTTKEYTime" : 777347328
+        }
+      ]
+    }
+  },
+  {
+    "BTTLastUpdatedAt" : 1774739889.832216,
+    "BTTTriggerType" : 624,
+    "BTTTriggerTypeDescriptionReadOnly" : "Please Select a Trigger ",
+    "BTTTriggerClass" : "BTTTriggerTypeKeySequence",
+    "BTTUUID" : "30EB8932-7B28-4478-A02C-A2C275A37F6B",
+    "BTTOrder" : 3,
+    "BTTActionsToExecute" : [
+      {
+        "BTTLastUpdatedAt" : 1754620744.9500639,
+        "BTTTriggerParentUUID" : "30EB8932-7B28-4478-A02C-A2C275A37F6B",
+        "BTTIsPureAction" : true,
+        "BTTUUID" : "33E79894-8571-48B7-8A68-B7ED4F1839BE",
+        "BTTShortcutToSend" : "55,8",
+        "BTTOrder" : 2
+      }
+    ],
+    "BTTKeySequence" : {
+      "BTTPauseBetween" : 0.29999999999999999,
+      "BTTKeyCount" : 1,
+      "BTTKeySequenceDownKeys" : [
+        {
+          "BTTKEYCode" : 61,
+          "BTTKEYDown" : 1,
+          "BTTKEYOrderRelevant" : 1,
+          "BTTKEYRequired" : 1,
+          "BTTKEYTime" : 777335040
+        }
+      ],
+      "BTTKeySequenceMixedKeys" : [
+        {
+          "BTTKEYCode" : 61,
+          "BTTKEYDown" : 1,
+          "BTTKEYOrderRelevant" : 1,
+          "BTTKEYRequired" : 1,
+          "BTTKEYTime" : 777335040
+        }
+      ]
+    }
+  },
+  {
+    "BTTLastUpdatedAt" : 1777737205.5244811,
+    "BTTTriggerType" : 624,
+    "BTTTriggerTypeDescriptionReadOnly" : "Please Select a Trigger ",
+    "BTTTriggerClass" : "BTTTriggerTypeKeySequence",
+    "BTTUUID" : "6DFDAF6A-1A82-4A7C-A6ED-9AE1B048D880",
+    "BTTOrder" : 4,
+    "BTTActionsToExecute" : [
+      {
+        "BTTLastUpdatedAt" : 1754620728.8622808,
+        "BTTTriggerParentUUID" : "6DFDAF6A-1A82-4A7C-A6ED-9AE1B048D880",
+        "BTTIsPureAction" : true,
+        "BTTUUID" : "834C1ABA-7091-46F2-9524-028B92492E3C",
+        "BTTShortcutToSend" : "55,9",
+        "BTTOrder" : 3
+      }
+    ],
+    "BTTKeySequence" : {
+      "BTTPauseBetween" : 0.29999999999999999,
+      "BTTKeyCount" : 2,
+      "BTTKeyboardType" : 4339,
+      "BTTKeySequenceDownKeys" : [
+        {
+          "BTTKEYCode" : 60,
+          "BTTKEYDown" : 1,
+          "BTTKEYOrderRelevant" : 1,
+          "BTTKEYRequired" : 1,
+          "BTTKEYTime" : 781302016
+        }
+      ],
+      "BTTKeySequenceMixedKeys" : [
+        {
+          "BTTKEYCode" : 60,
+          "BTTKEYDown" : 1,
+          "BTTKEYOrderRelevant" : 1,
+          "BTTKEYRequired" : 1,
+          "BTTKEYTime" : 781302016
+        },
+        {
+          "BTTKEYCode" : 60,
+          "BTTKEYRequired" : 1,
+          "BTTKEYTime" : 781302016
+        }
+      ],
+      "BTTKeySequenceUpKeys" : [
+        {
+          "BTTKEYCode" : 60,
+          "BTTKEYRequired" : 1,
+          "BTTKEYTime" : 781302016
+        }
+      ]
+    }
+  },
+  {
+    "BTTLastUpdatedAt" : 1774739889.8321052,
+    "BTTTriggerType" : 624,
+    "BTTTriggerTypeDescriptionReadOnly" : "Please Select a Trigger ",
+    "BTTTriggerClass" : "BTTTriggerTypeKeySequence",
+    "BTTUUID" : "D080974B-61F5-471E-83E6-8B9409C2647D",
+    "BTTOrder" : 5,
+    "BTTActionsToExecute" : [
+      {
+        "BTTLastUpdatedAt" : 1758005369.7413681,
+        "BTTTriggerParentUUID" : "D080974B-61F5-471E-83E6-8B9409C2647D",
+        "BTTIsPureAction" : true,
+        "BTTUUID" : "B45674F5-E90C-49DE-8765-FC0F14B432F6",
+        "BTTPredefinedActionType" : 189,
+        "BTTPredefinedActionName" : "ESC (Escape Key, respects pressed modifiers)",
+        "BTTOrder" : 4
+      }
+    ],
+    "BTTKeySequence" : {
+      "BTTPauseBetween" : 0.29999999999999999,
+      "BTTKeyCount" : 2,
+      "BTTKeyboardType" : 4339,
+      "BTTKeySequenceDownKeys" : [
+        {
+          "BTTKEYCharacter" : " 􀊠 Mute",
+          "BTTKEYCode" : 1007,
+          "BTTKEYDown" : 1,
+          "BTTKEYOrderRelevant" : 1,
+          "BTTKEYRequired" : 1,
+          "BTTKEYTime" : 779698112
+        }
+      ],
+      "BTTKeySequenceMixedKeys" : [
+        {
+          "BTTKEYCharacter" : " 􀊠 Mute",
+          "BTTKEYCode" : 1007,
+          "BTTKEYDown" : 1,
+          "BTTKEYOrderRelevant" : 1,
+          "BTTKEYRequired" : 1,
+          "BTTKEYTime" : 779698112
+        },
+        {
+          "BTTKEYCharacter" : " 􀊠 Mute",
+          "BTTKEYCode" : 1007,
+          "BTTKEYRequired" : 1,
+          "BTTKEYTime" : 779698112
+        }
+      ],
+      "BTTKeySequenceUpKeys" : [
+        {
+          "BTTKEYCharacter" : " 􀊠 Mute",
+          "BTTKEYCode" : 1007,
+          "BTTKEYRequired" : 1,
+          "BTTKEYTime" : 779698112
+        }
+      ]
+    }
+  }
+]
